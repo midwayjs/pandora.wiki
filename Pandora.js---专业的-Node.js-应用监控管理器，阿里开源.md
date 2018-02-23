@@ -113,36 +113,6 @@ await Promise.all(promises);
 
 当然还有更多的 Metrics 类型可以实践，[请具体参见文档]()。
 
-### 应用管理
-
-#### 应用管理 - 兼容常用的启动模式
-
-Pandora.js 提供了 fork 和 cluster 两种模式来启动应用，您只需要在初始化时简单选择：
-
-```shell
-$ pandora init app.js 
-? Which type do you like to generate ? (Use arrow keys)
-  fork 
-❯ cluster 
-```
-
-#### 应用管理 - 优雅的启停接口
-
-Pandora.js 提供了一个 Service 接口用于优雅的启动和停止：
-
-1. 启动
-
-* 依赖关系管理
-* 异步启动
-
-1. 停止
-
-* 按照依赖关系，逆序停止
-* 异步停止
-
-
-您只需要实现 `async start()` 和 `async stop()` 方法，然后注入给 Pandora.js 即可。
-
 ## 一个简单的例子
 
 这个例子的演示依赖两个部件：
