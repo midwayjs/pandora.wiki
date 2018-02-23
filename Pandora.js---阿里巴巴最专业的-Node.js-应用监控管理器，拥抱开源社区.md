@@ -46,7 +46,7 @@ Pandora.js 阿里巴巴产出的一个Node.js 应用监控管理器，可以让�
 ![undefined | center](https://img.alicdn.com/tfs/TB1IWGLaTtYBeNjy1XdXXXXyVXa-1758-1166.png "")
 
 
-** 调用了，哪里耗时多，一目了然**
+**调用了，哪里耗时多，一目了然**
 
 ![undefined | center](https://img.alicdn.com/tfs/TB1jCk1ax9YBuNjy0FfXXXIsVXa-2306-2152.png "")
 
@@ -64,7 +64,7 @@ Pandora.js 为您默认提供了近百项开箱即用的默认监控指标，让
 ![undefined | center](https://img.alicdn.com/tfs/TB1DwE0auuSBuNjy1XcXXcYjFXa-1742-1584.png "")
 
 
-** 操作系统指标，包含 Load、CPU、内存、磁盘、网络、TCP 等各种指标**
+**操作系统指标，包含 Load、CPU、内存、磁盘、网络、TCP 等各种指标**
 
 ![undefined | center](https://img.alicdn.com/tfs/TB1dCANawmTBuNjy1XbXXaMrVXa-1790-1720.png "")
 
