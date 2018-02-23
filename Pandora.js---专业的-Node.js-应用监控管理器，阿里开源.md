@@ -1,6 +1,6 @@
 ## TLDR
 
-Github: [http://github.com/miwayjs/pandora](http://github.com/miwayjs/pandora)， 欢迎 PR、Issue 和 Star.
+Github: [http://github.com/midwayjs/pandora](http://github.com/midwayjs/pandora)， 欢迎 PR、Issue 和 Star.
 
 Pandora.js 阿里巴巴产出的一个Node.js 应用监控管理器，可以让您对自己的 Node.js 应用了若指掌，我们的目标就是让应用可管理、可度量、可追踪。 
 
